@@ -1,0 +1,77 @@
+@import '@fontsource/space-grotesk/400.css';
+@import '@fontsource/space-grotesk/500.css';
+@import '@fontsource/space-grotesk/700.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    @apply box-border;
+    scrollbar-color: #206d37 Canvas;
+  }
+
+  body {
+    @apply m-0 min-h-screen bg-shell font-body text-ink;
+    background-image:
+      radial-gradient(circle at 0% 0%, rgba(31, 122, 83, 0.12) 0px, transparent 36%),
+      radial-gradient(circle at 100% 20%, rgba(147, 91, 15, 0.08) 0px, transparent 38%),
+      linear-gradient(180deg, #fafbf9 0%, #f4f6f3 100%);
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: #206d37 !important;
+  }
+
+  *::-webkit-scrollbar-button {
+    background-color: #206d37 !important;
+  }
+}
+
+.paw-overlay .paw-imprint {
+  animation-name: paw-imprint-life;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+.paw-overlay .static-paw {
+  opacity: 0;
+}
+
+@keyframes paw-imprint-life {
+  0% {
+    opacity: 0;
+  }
+
+  18% {
+    opacity: 0.96;
+  }
+
+  68% {
+    opacity: 0.78;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .paw-overlay .static-paw {
+    opacity: 0.58;
+  }
+}
