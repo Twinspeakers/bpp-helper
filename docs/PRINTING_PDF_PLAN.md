@@ -6,7 +6,7 @@ Last updated: March 12, 2026
 
 - v1 implemented:
   - A6 full-card PDF export
-  - single-card + selected-cards modes
+  - single-label + multiple-label modes
   - quantity
   - safe padding presets
   - include/exclude dimensions and notes
@@ -18,7 +18,7 @@ Export full barcode cards as A6 PDF labels for sticker printing, with safe paddi
 
 ## Output Spec (v1)
 
-- Page size: A6 portrait (`105mm x 148mm`)
+- Page size: A6 landscape (`148mm x 105mm`)
 - One card per page
 - Safe padding presets:
   - Tight: `3mm`

@@ -78,12 +78,12 @@ Each card supports:
 
 - `Export PDF` opens an A6 label export dialog.
 - Supports:
-  - single-card export
-  - selected-cards batch export
-  - quantity per selected card
+  - single-label export
+  - multiple-label export
+  - quantity per selected label
   - safe padding presets (`3mm`, `5mm`, `7mm`)
   - include/exclude dimensions and notes
-- Output is generated as one full card per A6 page (portrait), intended for sticker printer workflows.
+- Output is generated as one full card per A6 page (landscape), intended for sticker printer workflows.
 
 ## Main UI Files
 

@@ -27,10 +27,38 @@ After changes:
      - left: 3D wordmark scene
      - right: close button
    - PDF export dialog works:
-     - single-card export
-     - selected-cards export
+     - single-label export
+     - multiple-label export
      - quantity + padding options
-     - exported PDF opens and pages are A6 portrait
+     - preview updates and renders correctly
+     - exported PDF opens and pages are A6 landscape
+
+## Release Checklist
+
+Before pushing a release tag:
+
+1. Run `npm run lint`.
+2. Run `npm run build`.
+3. Spot-check deployment base path:
+   - build with `VITE_BASE_PATH=/bpp-helper/`
+   - confirm `dist/index.html` asset paths start with `/bpp-helper/`
+4. Verify key UX flows in production build:
+   - main page card scanning layout
+   - modified sorting + keyboard reordering
+   - Always On Top PiP open/close
+   - export modal close methods:
+     - `Esc`
+     - click outside modal
+     - right-click outside modal
+   - PDF export:
+     - single-label
+     - multiple-label
+     - A6 landscape pages
+5. Commit all intended files.
+6. Create and push a semver tag (for example `v1.0.0`).
+7. Confirm GitHub Actions:
+   - build succeeds
+   - Pages deploy succeeds
 
 ## Local Storage Keys
 
